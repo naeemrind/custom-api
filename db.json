@@ -4,7 +4,7 @@
       "id": 1,
       "title": "The importance of responsive design in modern web development",
       "text": "In the field of web design and development, the importance of responsive design in modern web development plays a crucial role. Designers and developers must consider various aspects to create effective solutions. Key elements include user-centered approaches, technical implementation, and ongoing trends. Best practices involve research, testing,",
-      "author": "Alex Johnson"
+      "author": "Naeem Rind"
     },
     {
       "id": 2,
@@ -34,7 +34,7 @@
       "id": 6,
       "title": "Accessibility guidelines every web designer should follow",
       "text": "In the field of web design and development, accessibility guidelines every web designer should follow plays a crucial role. Designers and developers must consider various aspects to create effective solutions. Key elements include user-centered approaches, technical implementation, and ongoing trends. Best practices involve research, testing, and iteration. This ensures",
-      "author": "Alex Johnson"
+      "author": "Naeem Rind"
     },
     {
       "id": 7,
@@ -110,4 +110,5 @@
     }
   ]
 }
+
 
